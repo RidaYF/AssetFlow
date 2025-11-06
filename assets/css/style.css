@@ -1,0 +1,57 @@
+/* Fichier : assets/css/style.css */
+
+/* Importation d'une police professionnelle */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+/* Définition des couleurs DSI pour le thème Bootstrap */
+:root {
+    /* Bleu foncé pour l'en-tête, le fond principal des cartes */
+    --bs-primary: #2c3e50; 
+    /* Bleu clair/cyan pour les accents (liens, icônes) */
+    --bs-info: #3498db;
+    /* Couleur pour les backgrounds légers */
+    --bs-body-bg: #f4f7f9; 
+    /* Couleur du texte principal */
+    --bs-body-color: #333;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--bs-body-bg);
+    padding-top: 56px; /* Espace pour le header fixed-top */
+}
+
+/* Style de l'en-tête et de la navigation */
+.navbar {
+    border-bottom: 3px solid var(--bs-info); /* Petite touche bleue claire */
+}
+
+/* Conteneur principal */
+.container {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    
+}
+
+/* Style des cartes et des tableaux */
+.card {
+    border: none;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Titres de page */
+h2 {
+    color: var(--bs-primary);
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Mise en forme des badges de statut */
+.badge {
+    font-size: 0.85em;
+    font-weight: 500;
+    padding: 0.5em 0.8em;
+}
